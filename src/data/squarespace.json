@@ -1,6 +1,6 @@
 {
   "source": "https://spacediscorecords.squarespace.com",
-  "syncedAt": "2026-12-17T21:07:31.334Z",
+  "syncedAt": "2026-12-18T19:41:15.193Z",
   "pages": {
     "/": {
       "path": "/",
@@ -3915,9 +3915,9 @@
       ],
       "images": [
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/a11c1dc6-1253-49fa-a0a3-a959b03dfbf1/spacedisco+logo+sq+white.png?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/62c1ba14-6744-470d-8d51-f18e4f75fcde/thursdays_future_dec17_2.PNG",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/282f5e54-bbcf-496d-a7f0-e51640dd5db9/2026+12+31+SQ.png",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/ba6a1b89-0e14-4388-9310-a94bee48abe1/2027+01+08+SQ.png",
+        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/62c1ba14-6744-470d-8d51-f18e4f75fcde/thursdays_future_dec17_2.PNG",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/08f15e89-b33b-4034-b302-bca641c1d8e7/NOV212026.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/00ecc8b8-e4d8-49c4-bedf-8a34a7c39c40/Halloween+AndThenYou+SQ+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/cf318504-7d42-487e-aab4-fa0181d1cd67/DT+ADE+SQ.png",
@@ -4214,10 +4214,6 @@
           "href": "https://spacediscorecords.bandcamp.com/music"
         },
         {
-          "label": "RSVP",
-          "href": "https://buy.mrblackapp.com/embed/8770/event?date=2026-12-17&eventId=53464"
-        },
-        {
           "label": "Tickets",
           "href": "https://www.tickettailor.com/events/spacediscorecords/2578408"
         },
@@ -4246,7 +4242,7 @@
           "href": "https://www.facebook.com/events/3362872873941180"
         }
       ],
-      "text": "EVENTS &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos UPCOMING EVENTS RSVP Tickets Tickets PAST EVENTS Click Here Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
+      "text": "EVENTS &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos UPCOMING EVENTS Tickets Tickets PAST EVENTS Click Here Click Here Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
     },
     "/mixes": {
       "path": "/mixes",
