@@ -1,6 +1,6 @@
 {
   "source": "https://spacediscorecords.squarespace.com",
-  "syncedAt": "2026-12-18T19:41:15.193Z",
+  "syncedAt": "2026-12-23T00:22:31.993Z",
   "pages": {
     "/": {
       "path": "/",
@@ -10,15 +10,15 @@
       "headings": [
         {
           "level": 2,
-          "text": "Latest Release"
-        },
-        {
-          "level": 2,
           "text": "Upcoming Events"
         },
         {
           "level": 2,
           "text": "Latest Album"
+        },
+        {
+          "level": 2,
+          "text": "Latest Release"
         },
         {
           "level": 2,
@@ -35,9 +35,9 @@
       ],
       "images": [
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/a11c1dc6-1253-49fa-a0a3-a959b03dfbf1/spacedisco+logo+sq+white.png?format=1500w",
-        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/c3ec9a32-8eab-4fdc-9f50-8f8dee0bbe30/SDR+559+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/282f5e54-bbcf-496d-a7f0-e51640dd5db9/2026+12+31+SQ.png",
-        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/feb425aa-85d6-4739-bb9f-72ffd80f5501/SDR+553+1080.jpg",
+        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/3facc73f-9ab1-42a6-a675-695041c8b09a/SDR+560+1080.jpg",
+        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/c3ec9a32-8eab-4fdc-9f50-8f8dee0bbe30/SDR+559+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/e5d766b6-82c4-40fe-aa3e-146fd2dd9b9f/Hatiras+Big+Love+Mix+SQ.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/4c1148a8-75b9-474f-a972-45fbee0762f9/t+shirt+ams+sq.jpg"
       ],
@@ -127,16 +127,16 @@
           "href": "https://spacediscorecords.bandcamp.com/music"
         },
         {
-          "label": "Listen",
-          "href": "https://spacediscorecords.com/music"
-        },
-        {
           "label": "Click",
           "href": "https://spacediscorecords.squarespace.com/events"
         },
         {
           "label": "Listen",
           "href": "https://spacediscorecords.com/albums"
+        },
+        {
+          "label": "Listen",
+          "href": "https://spacediscorecords.com/music"
         },
         {
           "label": "Listen",
@@ -147,7 +147,7 @@
           "href": "https://spacediscorecords.squarespace.com/merch"
         }
       ],
-      "text": "Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Make it stand out. Latest Release Browse the latest Spacedisco Records releases… Listen Upcoming Events Click to view events Click Latest Album Browse the latest Spacedisco Records albums! Listen Mixes Click to check out our latest DJ mixes… Listen Spacedisco Merchandise Shop limited run of exclusive Spacedisco merchandise… Shop Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
+      "text": "Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Make it stand out. Upcoming Events Click to view events Click Latest Album Browse the latest Spacedisco Records albums! Listen Latest Release Browse the latest Spacedisco Records releases… Listen Mixes Click to check out our latest DJ mixes… Listen Spacedisco Merchandise Shop limited run of exclusive Spacedisco merchandise… Shop Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
     },
     "/music": {
       "path": "/music",
@@ -166,6 +166,7 @@
       ],
       "images": [
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/a11c1dc6-1253-49fa-a0a3-a959b03dfbf1/spacedisco+logo+sq+white.png?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/3facc73f-9ab1-42a6-a675-695041c8b09a/SDR+560+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/c3ec9a32-8eab-4fdc-9f50-8f8dee0bbe30/SDR+559+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/1a88df03-852c-4a23-a33d-4cc0f52064d8/SDR+558+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/0e2efda9-7bd0-4f94-a5bd-e958f25f3787/SDR+557+1080.jpg",
@@ -806,6 +807,10 @@
         {
           "label": "",
           "href": "https://spacediscorecords.bandcamp.com/music"
+        },
+        {
+          "label": "Listen",
+          "href": "https://orcd.co/sdr560"
         },
         {
           "label": "Listen",
@@ -3012,7 +3017,7 @@
           "href": "https://orcd.co/sdr001"
         }
       ],
-      "text": "Music &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Releases 501+ Listen Listen Listen Listen Listen Click Here Listen Listen Listen Description goes here Listen Description goes here Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 401 - 500 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 301 - 400 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 201 - 300 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 101 - 200 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 01 - 100 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Spacedisco Selections Check out the Spacedisco Selections playlist at Spotify. Updated weekly and curated by Spacedisco label boss Hatiras. It features all of the latest releases plus more. Follow and enjoy! Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
+      "text": "Music &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Releases 501+ Listen Listen Listen Listen Listen Listen Click Here Listen Listen Listen Description goes here Listen Description goes here Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 401 - 500 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 301 - 400 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 201 - 300 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 101 - 200 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Releases 01 - 100 Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Spacedisco Selections Check out the Spacedisco Selections playlist at Spotify. Updated weekly and curated by Spacedisco label boss Hatiras. It features all of the latest releases plus more. Follow and enjoy! Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
     },
     "/albums": {
       "path": "/albums",
@@ -3031,6 +3036,7 @@
       ],
       "images": [
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/a11c1dc6-1253-49fa-a0a3-a959b03dfbf1/spacedisco+logo+sq+white.png?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/3facc73f-9ab1-42a6-a675-695041c8b09a/SDR+560+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/feb425aa-85d6-4739-bb9f-72ffd80f5501/SDR+553+1080.jpg",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/17201173-3778-4988-83ad-cafe4df38cd5/10+Year+Pt+2+3000+1080.png",
         "https://images.squarespace-cdn.com/content/v1/62043b7703ed5553947b7976/07d07d95-9d40-4e5f-88c3-2419a17264dd/SDR+541+1080.jpg",
@@ -3167,6 +3173,10 @@
         {
           "label": "",
           "href": "https://spacediscorecords.bandcamp.com/music"
+        },
+        {
+          "label": "Listen",
+          "href": "https://orcd.co/sdr560"
         },
         {
           "label": "Listen",
@@ -3373,7 +3383,7 @@
           "href": "https://orcd.co/sdr050"
         }
       ],
-      "text": "Albums &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos ALBUMS Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Spacedisco Selections Check out the Spacedisco Selections playlist at Spotify. Updated weekly and curated by Spacedisco label boss Hatiras. It features all of the latest releases plus more. Follow and enjoy! Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
+      "text": "Albums &mdash; Spacedisco Records 0 Skip to Content Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos Open Menu Close Menu Home Events Music Albums Merch Playlist Artists Mixes Booking Demos ALBUMS Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Listen Spacedisco Selections Check out the Spacedisco Selections playlist at Spotify. Updated weekly and curated by Spacedisco label boss Hatiras. It features all of the latest releases plus more. Follow and enjoy! Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. Join Spacedisco Records Sign up with your email address to subscribe to the Spacedisco Records newsletter and connect with us! Email Address Sign Up Thank you!"
     },
     "/artists": {
       "path": "/artists",
